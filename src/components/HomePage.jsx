@@ -30,7 +30,7 @@ const HomePage = ({ onGetStarted }) => {
         </div>
       </main>
 
-      <div className="mx-auto flex justify-center mt-4 sm:mt-6">
+      <div className="mx-auto  flex justify-center mt-4 sm:mt-6">
   <section className="py-6 sm:py-10 max-w-8xl bg-white/10 rounded-xl sm:rounded-3xl mx-4">
         <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 px-4">
           <div className="bg-white p-4 sm:p-6 rounded-xl shadow-sm">
