@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@layer base {
+  body {
+    @apply min-h-screen bg-gradient-to-br from-blue-300 to-blue-950;
+  }
+}
